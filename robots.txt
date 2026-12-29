@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://binaryvipinpoint31.github.io/pubg-performance-network-optimizer-network-la/sitemap.xml
